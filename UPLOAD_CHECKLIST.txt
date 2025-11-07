@@ -1,0 +1,34 @@
+═══════════════════════════════════════════════════════
+  CHECKLIST - CÁC FILE CẦN UPLOAD LÊN HOSTING
+═══════════════════════════════════════════════════════
+
+📁 CÁC FILE BẮT BUỘC:
+  ☐ index.html          (File chính của game)
+  ☐ style.css           (File CSS styling)
+  ☐ game.js             (File JavaScript logic)
+  ☐ .htaccess           (File cấu hình Apache - tùy chọn)
+
+📁 THƯ MỤC:
+  ☐ assets/             (Thư mục chứa ảnh - có thể để trống)
+
+═══════════════════════════════════════════════════════
+  HƯỚNG DẪN NHANH
+═══════════════════════════════════════════════════════
+
+1. Đăng nhập cPanel: http://thanhtung2612.id.vn/cpanel
+2. Mở File Manager
+3. Vào thư mục: public_html (hoặc www)
+4. Upload tất cả files trên vào đây
+5. Kiểm tra: http://thanhtung2612.id.vn
+
+═══════════════════════════════════════════════════════
+  LƯU Ý
+═══════════════════════════════════════════════════════
+
+✓ Đảm bảo tất cả files cùng thư mục
+✓ Không cần upload: README.md, DEPLOY_GUIDE.md
+✓ File .htaccess có thể bỏ qua nếu hosting không dùng Apache
+✓ Sau khi upload, kiểm tra bằng F12 (Console) xem có lỗi không
+
+═══════════════════════════════════════════════════════
+

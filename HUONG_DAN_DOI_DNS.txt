@@ -1,0 +1,61 @@
+═══════════════════════════════════════════════════════
+  HƯỚNG DẪN ĐỔI DNS TRÊN WINDOWS
+═══════════════════════════════════════════════════════
+
+CÁCH 1: QUA SETTINGS (Windows 10/11) - DỄ NHẤT
+─────────────────────────────────────────────────────
+1. Nhấn Windows + I để mở Settings
+2. Click "Network & Internet"
+3. Click "Wi-Fi" (nếu dùng WiFi) hoặc "Ethernet" (nếu dùng dây)
+4. Click vào tên mạng bạn đang dùng
+5. Scroll xuống, tìm "DNS server assignment"
+6. Click "Edit"
+7. Chọn "Manual"
+8. Bật "IPv4"
+9. Nhập:
+   Preferred DNS: 8.8.8.8
+   Alternate DNS: 8.8.4.4
+10. Click "Save"
+11. Xóa cache: ipconfig /flushdns
+
+CÁCH 2: QUA CONTROL PANEL (Tất cả Windows)
+─────────────────────────────────────────────────────
+1. Nhấn Windows + R
+2. Gõ: control
+3. Enter
+4. Chọn "Network and Sharing Center"
+5. Click "Change adapter settings" (bên trái)
+6. Right-click vào WiFi hoặc Ethernet đang dùng
+7. Chọn "Properties"
+8. Tìm và click chọn "Internet Protocol Version 4 (TCP/IPv4)"
+9. Click "Properties"
+10. Chọn "Use the following DNS server addresses"
+11. Nhập:
+    Preferred: 8.8.8.8
+    Alternate: 8.8.4.4
+12. Click OK → OK
+13. Xóa cache: ipconfig /flushdns
+
+CÁCH 3: QUA COMMAND PROMPT (Admin)
+─────────────────────────────────────────────────────
+1. Right-click Start → "Windows PowerShell (Admin)"
+2. Chạy lệnh:
+   netsh interface ip set dns "Wi-Fi" static 8.8.8.8
+   netsh interface ip add dns "Wi-Fi" 8.8.4.4 index=2
+3. Xóa cache: ipconfig /flushdns
+
+═══════════════════════════════════════════════════════
+  SAU KHI ĐỔI DNS:
+═══════════════════════════════════════════════════════
+
+1. Xóa DNS cache:
+   - Mở Command Prompt (Admin)
+   - Gõ: ipconfig /flushdns
+   - Enter
+
+2. Đóng và mở lại trình duyệt
+
+3. Thử truy cập: thanhtung2612.id.vn
+
+═══════════════════════════════════════════════════════
+
